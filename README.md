@@ -1,4 +1,4 @@
-# Activity 4 — DIDLab ERC-20 DApp UI
+# Assignment 4 — DIDLab ERC-20 DApp UI
 
 This repository contains the tiny DApp UI built for the **CampusCredit (CAMP)** ERC-20 token on the DIDLab network.
 
